@@ -1,0 +1,16 @@
+{
+  "name": "xams-load-tester",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/k6": "^1.2.0",
+    "k6": "^0.0.0"
+  }
+}
